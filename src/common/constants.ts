@@ -1,0 +1,1 @@
+export const CACHE_DEFAULT_TTL = Number(process.env.CACHE_DEFAULT_TTL) || 60;
